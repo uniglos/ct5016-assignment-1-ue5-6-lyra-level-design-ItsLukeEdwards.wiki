@@ -4,4 +4,4 @@ This is where I will be documenting the process of working through this assignme
 
 For this assignment, I'm aiming to follow the brief effectively and design a shooter level that works well for up to 18 players.
 
-I want it to be unique and have an interesting theme and a layout that can be fun to play on.
+I want it to be unique and have an interesting theme and a layout that is engaging and fun to play on.
