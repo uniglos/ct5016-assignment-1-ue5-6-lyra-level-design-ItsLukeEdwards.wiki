@@ -31,4 +31,4 @@ For the question, "If you could change any aspect of the game or your experience
 **Conclusion:**
 
 In conclusion, as I expected, a lot of people said the map was too big.
-So with this feedback in mind, I will downscale the map, shorten the corridors, make each room distinct and (in response to some great advice from a friend), have less inside rooms and a bigger outside open area.
+So with this feedback in mind, I will downscale the map, shorten the corridors, make each room distinct and (in response to some great advice from a friend), have less inside rooms, add more flank points and a bigger outside open area.
