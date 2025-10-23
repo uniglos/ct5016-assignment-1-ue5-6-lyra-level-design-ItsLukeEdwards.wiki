@@ -16,7 +16,7 @@ For the question, "Was there enough health pickups?", **56%** of the participant
 
 <img width="590" height="281" alt="image" src="https://github.com/user-attachments/assets/51c294f1-5346-4d90-8694-8249618aefaa" />
 
-For the question, "Was the map big enough?", *88%** of the participants said it was too big.
+For the question, "Was the map big enough?", **88%** of the participants said it was too big.
 
 <img width="611" height="280" alt="image" src="https://github.com/user-attachments/assets/efc9bdbf-4d9c-468f-9e28-96f6e03a27f0" />
 
