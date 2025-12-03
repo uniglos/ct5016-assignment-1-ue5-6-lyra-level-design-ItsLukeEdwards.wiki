@@ -6,3 +6,8 @@ Removing the closed corridors from V1 and having a wide open area between most o
 
 <img width="1141" height="823" alt="SpaceBattleV2_Back" src="https://github.com/user-attachments/assets/2b7e6a2e-0cdd-4cf7-b226-53785ebfbab6" />
 
+Initially, I was planning on having the level be two ships connected together, but with scaling down the level, I realized that changing it to be just one ship would be better as it would make the level feel less bloated.
+
+<img width="765" height="833" alt="SpaceBattleV2_Front" src="https://github.com/user-attachments/assets/f2075396-cbec-4373-897d-9e3bb036403c" />
+
+
