@@ -3,6 +3,8 @@ So my level was skipped.
 
 However, I did manage to get my Dad (who has played first person shooter games before) to test my level and give feedback on it.
 
+***
+
 Q. What stood out to you most while playing?
 
 A. Ease of movement and quick to get into encounters with the enemy team players.
@@ -80,6 +82,8 @@ Q. If you could change any aspect of the game or add anything to your experience
 A. Add jump pads and teleporters to navigate around the map easier as well as a space that's more enclosed.
 
 <img width="728" height="131" alt="image" src="https://github.com/user-attachments/assets/3f8f92f6-86ba-4756-8b19-796cc6a27e27" />
+
+***
 
 **Conclusion**
 
