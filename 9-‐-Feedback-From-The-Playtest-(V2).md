@@ -80,3 +80,7 @@ Q. If you could change any aspect of the game or add anything to your experience
 A. Add jump pads and teleporters to navigate around the map easier as well as a space that's more enclosed.
 
 <img width="728" height="131" alt="image" src="https://github.com/user-attachments/assets/3f8f92f6-86ba-4756-8b19-796cc6a27e27" />
+
+**Conclusion**
+
+In conclusion, I think the most important things to take from this playtest is that I need to make the level easier to navigate, have a more closed in area to contrast with the wide open area and have more weapons.
