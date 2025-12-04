@@ -28,6 +28,8 @@ For the question, "Was there anything you wanted to do that the game didn't let 
 
 For the question, "If you could change any aspect of the game or your experience, what would it be?", a lot of people mentioned making the map smaller as well as making the corridors shorter and making the capture points easier to get. It was also mentioned that I should make the rooms more distinct to avoid player confusion when thinking about where you are in relation to the map.
 
+***
+
 **Conclusion:**
 
 In conclusion, as I expected, a lot of people said the map was too big.
