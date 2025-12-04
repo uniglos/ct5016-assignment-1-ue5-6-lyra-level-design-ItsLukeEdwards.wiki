@@ -1,0 +1,1 @@
+For V3, based on the feedback from the playtest, I plan to add boost pads and jump pads to certain parts to help with navigating around the map, I plan to turn the Atrium area into a more closed in space but with verticality and I also plan to add secret weapons hidden around the map.
